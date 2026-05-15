@@ -13,30 +13,33 @@ Edit it freely — the automation re-reads it on every run.
 
 <!-- Add one per line. Email is the matcher; name is for your reference. -->
 
-- Your Manager (manager@example.com)
-- Skip-level (skip@example.com)
-- Key peer (peer@example.com)
+- <Your Manager> (manager@example.com)
+- <Skip-level> (skip@example.com)
+- <Key peer 1> (peer1@example.com)
+- <Key peer 2> (peer2@example.com)
 
 ## Always ATTENTION (patterns)
 
 <!-- Subject substrings or descriptions. The AI matches case-insensitively. -->
 
 - Direct asks where you are the only To: recipient and the body asks a question
-- Anything mentioning <important project codename or person>
-- SECURITY ADVISORY for the **current day** at your office location
-- Required learning **first nag** ("You still have time to complete...") — but subsequent nags become Noise
+- Anything mentioning <important project name or person you're tracking>
+- Building/site security advisories for the **current day** at your office location
+- Required learning **first nag** (e.g. "You still have time to complete...") — but subsequent nags become Noise
 
 ## Always Potential Noise (patterns)
 
-- "Compete Win" pile-on threads (any region) — original post AND every "+1 / nice job" reply
-- Any thread where peers are replying "mine looks good" to a manager's group ask
-- mylearn / learning@microsoft.com registration confirmations
-- MSGSOC retroactive advisories (yesterday's date, NOT today's) and general "best practices" PDFs
-- Recruiting system: "Please provide Feedback for [Name]"
-- Viva Engage announcements ("New issue of What's Next…")
-- MFM Idol Hour, Spotlight, certification leaderboard fluff
-- External marketing: Stripe, Tom Bihn, SalesLoft, InstallerSHOW, etc.
-- Service Awards milestone reminders (already tagged once = leave further reminders alone)
+<!-- Replace these with the recurring noise patterns YOU see. -->
+
+- Internal "win celebration" pile-on threads — original post AND every "+1 / nice job" reply
+- Group-ask threads where peers are replying "mine looks good" to confirm a routine action
+- Training system registration confirmations and "you registered for X" emails
+- Retroactive security advisories (yesterday's date, not today's) and general "best practices" PDFs
+- Recruiting system "Please provide feedback for [Name]" nags
+- Internal newsletter / community announcements you've stopped reading
+- Internal contests, leaderboards, recognition fluff
+- External marketing emails (vendor newsletters, conference promos, webinar invites)
+- Anniversary / milestone reminders after the first one
 
 ## Substantive threads — leave uncategorized (don't tag at all)
 
